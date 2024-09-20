@@ -15,7 +15,7 @@ import random
 import execution
 
 from .py.log import log, log_known_message
-from .py.config import get_config_value
+# from .py.config import get_config_value
 from .py.server.rgthree_server import *
 
 from .py.context import RgthreeContext
@@ -71,9 +71,9 @@ NODE_CLASS_MAPPINGS = {
   RgthreePowerPuter.NAME: RgthreePowerPuter,
 }
 
-if get_config_value('unreleased.dynamic_context.enabled') is True:
-  NODE_CLASS_MAPPINGS[RgthreeDynamicContext.NAME] = RgthreeDynamicContext
-  NODE_CLASS_MAPPINGS[RgthreeDynamicContextSwitch.NAME] = RgthreeDynamicContextSwitch
+# if get_config_value('unreleased.dynamic_context.enabled') is True:
+#   NODE_CLASS_MAPPINGS[RgthreeDynamicContext.NAME] = RgthreeDynamicContext
+#   NODE_CLASS_MAPPINGS[RgthreeDynamicContextSwitch.NAME] = RgthreeDynamicContextSwitch
 
 # WEB_DIRECTORY is the comfyui nodes directory that ComfyUI will link and auto-load.
 WEB_DIRECTORY = "./web/comfyui"
@@ -111,5 +111,5 @@ adjs = ['exciting', 'extraordinary', 'epic', 'fantastic', 'magnificent']
 log(f'Loaded {len(nodes)} {random.choice(adjs)} nodes. 🎉', color='BRIGHT_GREEN')
 print()
 
-if get_config_value('announcements.comfy-nodes-20.incompatible', True):
-  log_known_message('NODES2.0')
+# if get_config_value('announcements.comfy-nodes-20.incompatible', True):
+#   log_known_message('NODES2.0')
